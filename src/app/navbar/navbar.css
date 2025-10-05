@@ -1,0 +1,22 @@
+
+
+.Navbar{
+    background-color: rgb(117, 117, 117);
+    width: 100%;
+    display: flex;
+    box-sizing: border-box;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding-left:64px;
+    padding-right:64px;
+    padding-top:24px;
+    padding-bottom:24px;
+}
+
+
+.Navbar-title{
+    color: rgb(0, 0, 0);
+    font-size: 32px;
+   
+}
